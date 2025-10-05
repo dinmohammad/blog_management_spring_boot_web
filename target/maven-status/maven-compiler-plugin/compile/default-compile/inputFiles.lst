@@ -1,0 +1,16 @@
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/repository/PostRepository.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/repository/UserRepository.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/model/User.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/controller/AuthController.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/BlogApplication.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/service/UserService.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/controller/HomeController.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/repository/CommentRepository.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/service/CommentService.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/controller/CommentController.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/service/PostService.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/controller/PostController.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/model/Comment.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/controller/HealthCheckController.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/model/Post.java
+/Applications/XAMPP/xamppfiles/htdocs/BlogApplication/src/main/java/com/example/blog/exception/GlobalExceptionHandler.java
